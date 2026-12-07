@@ -3,8 +3,11 @@ name = "novel-backend"
 version = "0.1.0"
 dependencies = [
   "django==4.1",
-  "djangorestframework==3.14"
+  "djangorestframework==3.14",
 ]
-
+[dependency-groups]
+psql = [
+  "psycopg2-binary",
+]
 [tool.vercel]
 entrypoint = "novel_backend.novel_backend.wsgi:application"

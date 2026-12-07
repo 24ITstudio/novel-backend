@@ -26,6 +26,8 @@ SECRET_KEY = "django-insecure-)k(#w6att(i-mz!$0@$aw(+*n&9jger9b634zt$(r!q(4fzid9
 DEBUG = True
 
 ALLOWED_HOSTS = [
+        'novel-backend.api.lighilit.top',
+        '.vercel.app',
   ]
 
 
